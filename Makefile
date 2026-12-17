@@ -7,6 +7,7 @@ all: clean build
 build:
 	mkdir -p out
 	gcc -std=c23 -O2 -Wall -Wextra -o out/$(APP_NAME) src/main.c
+	@echo -e "\nSUCCESS: Build completed!\n"
 
 clean:
 	rm -fr out
